@@ -1,6 +1,6 @@
 # Jason C. Hammons
 
-AI systems engineer. 15+ years designing, building and operating secure systems: on-device LLM inference and interpretability, data-center and cloud migrations, disaster recovery, zero-trust networking, hardened Linux deployments. Independent consultant since 2020.
+Systems Engineer. 15+ years designing, building and operating secure systems: on-device LLM inference and interpretability, data-center and cloud migrations, disaster recovery, zero-trust networking, hardened Linux deployments. Independent consultant since 2020.
 
 ## Stack
 
